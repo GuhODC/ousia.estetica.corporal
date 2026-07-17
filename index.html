@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ousia | Estética Corporal & Massoterapia em Pouso Alegre</title>
+<meta name="description" content="Ousia Estética Corporal & Massoterapia com a esteticista Evelyn. Um espaço para renovar sua energia, aliviar dores e trazer leveza. Pouso Alegre/MG. Agende seu horário.">
+<meta property="og:title" content="Ousia | Estética Corporal & Massoterapia">
+<meta property="og:description" content="Um espaço pensado para renovar sua energia, aliviar dores e trazer leveza ao seu dia.">
+<meta property="og:image" content="https://ousiaestetica.linknabiovip.com.br/assets/evelyn-ousia-DqE6Cgrx.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold:#c2a35a;
+  --gold-deep:#a8863f;
+  --gold-soft:#d9c39a;
+  --ink:#3b332b;          /* marrom/taupe escuro */
+  --muted:#8c8073;
+  --muted-2:#ab9f90;
+  --bg:#faf5ec;           /* creme */
+  --bg-2:#ffffff;
+  --cream-2:#f3ebdd;
+  --line:#eadfcc;
+  --line-2:#ddceb2;
+  --wa:#25d366;
+  --radius:16px;
+  --maxw:1160px;
+  --shadow:0 34px 70px -34px rgba(90,70,35,.4);
+  --shadow-soft:0 20px 44px -26px rgba(90,70,35,.34);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;font-weight:400;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,.disp{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.08;letter-spacing:.005em}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.eyebrow{font-family:'Jost';text-transform:uppercase;letter-spacing:.32em;font-size:11.5px;font-weight:500;color:var(--gold-deep)}
+.section{padding:104px 0}
+@media(max-width:760px){.section{padding:68px 0}}
+.divider{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--gold);margin:0 auto}
+.divider::before,.divider::after{content:"";height:1px;width:46px;background:linear-gradient(90deg,transparent,var(--gold-soft))}
+.divider::after{background:linear-gradient(90deg,var(--gold-soft),transparent)}
+
+/* Wordmark */
+.wm{display:flex;flex-direction:column;line-height:1}
+.wm .name{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:30px;color:var(--gold-deep);letter-spacing:.02em}
+.wm .sub{font-family:'Jost';text-transform:uppercase;letter-spacing:.24em;font-size:8.5px;color:var(--muted);font-weight:500;margin-top:1px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:'Jost';font-weight:500;font-size:14.5px;letter-spacing:.02em;
+  padding:15px 28px;border-radius:999px;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,border-color .2s,color .2s;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-wa{background:var(--wa);color:#04240f;box-shadow:0 12px 26px -12px rgba(37,211,102,.6)}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 18px 34px -12px rgba(37,211,102,.7)}
+.btn-gold{background:linear-gradient(120deg,var(--gold),var(--gold-deep));color:#fff;box-shadow:0 14px 30px -14px rgba(168,134,63,.6)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 20px 40px -16px rgba(168,134,63,.7)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line-2)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold-deep);transform:translateY(-2px)}
+.btn-block{width:100%;justify-content:center}
+.btn:active{transform:translateY(0) scale(.985)}
+
+/* Nav */
+header.nav{position:sticky;top:0;z-index:50;background:rgba(250,245,236,.82);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid var(--line)}
+.nav-in{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.nav-links{display:flex;align-items:center;gap:34px}
+.nav-links a{font-size:14px;color:var(--muted);font-weight:400;letter-spacing:.02em;transition:color .15s}
+.nav-links a:hover{color:var(--gold-deep)}
+.nav-cta .btn{padding:11px 22px;font-size:13.5px}
+.burger{display:none;background:#fff;border:1px solid var(--line-2);border-radius:10px;padding:9px;cursor:pointer}
+.burger svg{width:22px;height:22px;stroke:var(--ink)}
+@media(max-width:900px){.nav-links,.nav-cta .btn-ghost{display:none}.burger{display:inline-flex}}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:72px 0 88px}
+.hero::before{content:"";position:absolute;top:-140px;right:-120px;width:460px;height:460px;border-radius:50%;
+  background:radial-gradient(circle,rgba(194,163,90,.14),transparent 62%);z-index:0}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(42px,6vw,74px);font-weight:600;margin:20px 0 0}
+.hero h1 em{font-style:italic;color:var(--gold-deep)}
+.hero .sub{margin-top:22px;font-size:clamp(16px,2vw,18px);color:var(--muted);max-width:42ch;font-weight:300}
+.hero-actions{margin-top:34px;display:flex;flex-wrap:wrap;gap:14px}
+.hero-badge{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;background:#fff;border:1px solid var(--line-2);
+  font-size:12.5px;color:var(--muted);font-weight:400;box-shadow:var(--shadow-soft)}
+.hero-badge .stars{color:var(--gold);letter-spacing:1px}
+.hero-badge b{color:var(--ink);font-weight:600}
+.hero-visual{position:relative}
+.ph{position:relative;border-radius:200px 200px 18px 18px;overflow:hidden;background:linear-gradient(160deg,var(--cream-2),var(--gold-soft));box-shadow:var(--shadow)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-visual .ph{aspect-ratio:4/5;max-width:430px;margin-left:auto}
+.hero-visual .float{position:absolute;left:-8px;bottom:28px;background:#fff;border-radius:14px;padding:14px 20px;box-shadow:var(--shadow);text-align:center}
+.hero-visual .float .n{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:24px;color:var(--gold-deep);line-height:1}
+.hero-visual .float small{color:var(--muted);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:44px}.hero-visual .ph{margin:0 auto}}
+
+/* Tags */
+.tagrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.tagrow span{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line-2);border-radius:999px;padding:8px 16px;font-size:12.5px;color:var(--ink);letter-spacing:.04em}
+.tagrow span i{width:6px;height:6px;border-radius:50%;background:var(--gold)}
+
+/* Trust */
+.trust{background:var(--cream-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust-in{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:30px 0}
+.trust-item{text-align:center}
+.trust-item .n{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:600;color:var(--ink)}
+.trust-item .n .s{color:var(--gold)}
+.trust-item .l{font-size:11.5px;color:var(--muted-2);text-transform:uppercase;letter-spacing:.16em;margin-top:2px}
+@media(max-width:600px){.trust-in{grid-template-columns:1fr;gap:16px}}
+
+/* Head */
+.head{max-width:620px;margin:0 auto 56px;text-align:center}
+.head h2{font-size:clamp(32px,4.8vw,52px);font-weight:600;margin-top:16px}
+.head p{margin-top:14px;color:var(--muted);font-size:16.5px;font-weight:300}
+
+/* Sobre */
+.about{display:grid;grid-template-columns:1fr 1.05fr;gap:60px;align-items:center}
+.about .ph{aspect-ratio:5/4;border-radius:18px}
+.about-text .eyebrow{margin-bottom:0}
+.about-text h2{font-size:clamp(30px,4.4vw,48px);font-weight:600;margin-top:14px}
+.about-text .quote-lead{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:var(--gold-deep);margin-top:18px;line-height:1.35}
+.about-text p{color:var(--muted);font-size:16px;margin-top:16px;font-weight:300}
+.about-text p strong{color:var(--ink);font-weight:500}
+@media(max-width:900px){.about{grid-template-columns:1fr;gap:40px}.about .ph{max-width:520px;margin:0 auto}}
+
+/* Tratamentos */
+.treat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.treat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px 28px;transition:transform .2s,box-shadow .2s,border-color .2s;position:relative;overflow:hidden}
+.treat::after{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold-soft),var(--gold));opacity:0;transition:opacity .2s}
+.treat:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:transparent}
+.treat:hover::after{opacity:1}
+.treat .ic{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;margin-bottom:20px;background:var(--cream-2);border:1px solid var(--line-2)}
+.treat .ic svg{width:25px;height:25px;stroke:var(--gold-deep)}
+.treat h3{font-size:25px;font-weight:600}
+.treat p{margin-top:8px;color:var(--muted);font-size:14.5px;font-weight:300}
+.treat a{margin-top:18px;display:inline-flex;align-items:center;gap:8px;color:var(--gold-deep);font-weight:500;font-size:14px}
+.treat a svg{width:16px;height:16px;transition:transform .18s}
+.treat:hover a svg{transform:translateX(4px)}
+@media(max-width:880px){.treat-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.treat-grid{grid-template-columns:1fr}}
+
+/* Experiência CTA */
+.exp{position:relative;background:linear-gradient(135deg,#4a4038,#2f2822);color:#f4ecdd;text-align:center;overflow:hidden}
+.exp::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 0%,rgba(194,163,90,.22),transparent 55%)}
+.exp .wrap{position:relative;z-index:1}
+.exp h2{font-size:clamp(30px,4.6vw,50px);font-weight:600;color:#fff}
+.exp h2 em{font-style:italic;color:var(--gold-soft)}
+.exp p{max-width:52ch;margin:16px auto 0;color:#d9cfbf;font-weight:300;font-size:16.5px}
+.exp .btn{margin-top:30px}
+
+/* Depoimentos */
+.dep-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dep{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px 26px;display:flex;flex-direction:column}
+.dep .stars{color:var(--gold);letter-spacing:2px;font-size:15px}
+.dep p{margin-top:14px;color:var(--ink);font-size:15px;font-weight:300;font-style:italic;flex:1}
+.dep .who{margin-top:18px;display:flex;align-items:center;gap:12px}
+.dep .av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold),var(--gold-deep));color:#fff;font-family:'Cormorant Garamond';font-weight:600;font-size:18px}
+.dep .who b{font-weight:500;font-size:14px;color:var(--ink)}
+.dep .who small{display:block;color:var(--muted-2);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase}
+@media(max-width:880px){.dep-grid{grid-template-columns:1fr}}
+
+/* Contato */
+.contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:start}
+.info{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.info .ic{width:46px;height:46px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--cream-2);border:1px solid var(--line-2)}
+.info .ic svg{width:21px;height:21px;stroke:var(--gold-deep)}
+.info .t{font-family:'Jost';text-transform:uppercase;letter-spacing:.14em;font-size:11px;color:var(--muted-2)}
+.info .v{font-size:15.5px;color:var(--ink);margin-top:3px;font-weight:400}
+.info .v a:hover{color:var(--gold-deep)}
+.contact-cta{background:linear-gradient(160deg,#fff,var(--cream-2));border:1px solid var(--line-2);border-radius:20px;padding:38px 32px;box-shadow:var(--shadow-soft)}
+.contact-cta h3{font-size:30px;font-weight:600}
+.contact-cta p{color:var(--muted);font-size:15px;margin:12px 0 22px;font-weight:300}
+.socials{display:flex;gap:12px;margin-top:20px}
+.socials a{width:46px;height:46px;border-radius:50%;border:1px solid var(--line-2);display:grid;place-items:center;transition:transform .18s,border-color .18s,background .18s}
+.socials a:hover{transform:translateY(-3px);border-color:var(--gold);background:var(--cream-2)}
+.socials a svg{width:21px;height:21px;fill:var(--gold-deep)}
+@media(max-width:900px){.contact-grid{grid-template-columns:1fr;gap:32px}}
+
+/* Footer */
+footer{background:#2f2822;color:#d9cfbf;padding:52px 0 60px;text-align:center}
+footer .wm{align-items:center}
+footer .wm .name{color:var(--gold-soft)}
+footer .wm .sub{color:#a89a86}
+footer .made{color:#a89a86;font-size:12.5px;margin-top:16px;line-height:1.8}
+
+/* Float WA */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -6px rgba(37,211,102,.55);animation:pulse 2.6s infinite}
+.wa-float svg{width:32px;height:32px;fill:#04240f}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.45)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.wa-float{animation:none}html{scroll-behavior:auto}}
+
+/* Mobile menu */
+.mobile-menu{display:none;position:fixed;inset:78px 0 0;z-index:49;background:rgba(250,245,236,.98);backdrop-filter:blur(8px);padding:28px 24px;flex-direction:column;gap:4px}
+.mobile-menu.open{display:flex}
+.mobile-menu a{padding:16px 4px;font-family:'Cormorant Garamond';font-weight:600;font-size:24px;border-bottom:1px solid var(--line);color:var(--ink)}
+.mobile-menu .btn{margin-top:22px}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="#topo" class="wm">
+      <span class="name">Ousia</span>
+      <span class="sub">Estética Corporal &amp; Massoterapia</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#sobre">Sobre</a>
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#tratamentos" class="btn btn-ghost">Tratamentos</a>
+      <a href="https://api.whatsapp.com/send?phone=5535999899632&text=Ol%C3%A1%2C%20Ousia!%20Vim%20pelo%20site%20e%20quero%20agendar%20meu%20hor%C3%A1rio." target="_blank" rel="noopener" class="btn btn-wa">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 3.5 17.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-2.9.9.92-2.84-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-5.8c-.3-.15-1.8-.9-2.08-1-.28-.1-.48-.15-.68.15s-.78 1-.96 1.2c-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.5-.5-.68-.51h-.58c-.2 0-.53.07-.8.38-.28.3-1.05 1.02-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.8-.74 2.05-1.45.25-.7.25-1.31.18-1.44-.07-.13-.27-.2-.57-.35z"/></svg>
+        Agendar
+      </a>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#sobre">Sobre</a><a href="#tratamentos">Tratamentos</a><a href="#depoimentos">Depoimentos</a><a href="#contato">Contato</a>
+  <a href="https://api.whatsapp.com/send?phone=5535999899632&text=Ol%C3%A1%2C%20Ousia!%20Vim%20pelo%20site%20e%20quero%20agendar%20meu%20hor%C3%A1rio." target="_blank" rel="noopener" class="btn btn-wa btn-block">Agendar meu horário</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="topo">
+  <div class="wrap hero-grid">
+    <div class="hero-copy reveal">
+      <span class="hero-badge"><span class="stars">★★★★★</span> <b>5,0</b> · 110 avaliações no Google</span>
+      <p class="eyebrow" style="margin-top:20px">Estética Corporal &amp; Massoterapia</p>
+      <h1>Um espaço para <em>renovar</em> a sua energia e trazer leveza</h1>
+      <p class="sub">Massagens e terapias que aliviam dores, relaxam o corpo e cuidam de você. Com a esteticista Evelyn, em Pouso Alegre.</p>
+      <div class="hero-actions">
+        <a href="https://api.whatsapp.com/send?phone=5535999899632&text=Ol%C3%A1%2C%20Ousia!%20Vim%20pelo%20site%20e%20quero%20agendar%20meu%20hor%C3%A1rio." target="_blank" rel="noopener" class="btn btn-wa">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 3.5 17.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm4.5 12.4c-.3-.15-1.8-.9-2.08-1-.28-.1-.48-.15-.68.15s-.78 1-.96 1.2c-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.5-.5-.68-.51h-.58c-.2 0-.53.07-.8.38-.28.3-1.05 1.02-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.8-.74 2.05-1.45.25-.7.25-1.31.18-1.44-.07-.13-.27-.2-.57-.35z"/></svg>
+          Agendar meu horário
+        </a>
+        <a href="#tratamentos" class="btn btn-ghost">Ver tratamentos</a>
+      </div>
+      <div class="tagrow">
+        <span><i></i> Massoterapia</span>
+        <span><i></i> Corporal</span>
+        <span><i></i> Facial</span>
+        <span><i></i> Terapêutica</span>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="ph"><img src="https://ousiaestetica.linknabiovip.com.br/assets/evelyn-ousia-DqE6Cgrx.jpg" alt="Evelyn, esteticista da Ousia" onerror="this.remove()"></div>
+      <div class="float">
+        <span class="n">Evelyn</span>
+        <small>Esteticista Especializada</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<div class="trust">
+  <div class="wrap trust-in">
+    <div class="trust-item reveal"><div class="n">5,0 <span class="s">★</span></div><div class="l">110 avaliações no Google</div></div>
+    <div class="trust-item reveal"><div class="n">Massoterapia</div><div class="l">Corporal · Facial · Terapêutica</div></div>
+    <div class="trust-item reveal"><div class="n">Pouso Alegre</div><div class="l">Nova Pouso Alegre / MG</div></div>
+  </div>
+</div>
+
+<!-- SOBRE -->
+<section class="section" id="sobre">
+  <div class="wrap about">
+    <div class="reveal">
+      <div class="ph"><img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=1000&q=80" alt="Ambiente de bem-estar da Ousia" onerror="this.remove()"></div>
+    </div>
+    <div class="about-text reveal">
+      <p class="eyebrow">Sobre a Ousia</p>
+      <h2>Cuidado, acolhimento e leveza</h2>
+      <p class="quote-lead">"Um espaço pensado para renovar sua energia, aliviar dores e trazer leveza ao seu dia."</p>
+      <p>Na <strong>Ousia</strong>, cada atendimento é conduzido com carinho e técnica pela esteticista <strong>Evelyn</strong>. Um ambiente acolhedor e impecável, onde você desacelera, alivia tensões e se reconecta com o seu bem-estar.</p>
+      <p>Mais de <strong>110 avaliações 5 estrelas</strong> traduzem a experiência de quem já viveu esse cuidado. Aqui, você é sempre tratada como especial.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TRATAMENTOS -->
+<section class="section" id="tratamentos" style="background:var(--cream-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="divider">&#10047;</div>
+      <p class="eyebrow" style="margin-top:14px">Nossos tratamentos</p>
+      <h2>Toque, técnica e relaxamento</h2>
+      <p>Escolha a experiência ideal para o seu momento e agende pelo WhatsApp.</p>
+    </div>
+    <div class="treat-grid">
+      <article class="treat reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14c2-4 6-6 8-6s6 2 8 6"/><path d="M8 14c0 2 1.8 4 4 4s4-2 4-4"/></svg></div>
+        <h3>Massagem Relaxante</h3>
+        <p>Alivia tensões, reduz o estresse e devolve a sensação de leveza ao corpo.</p>
+        <a href="https://api.whatsapp.com/send?phone=5535999899632&text=Ol%C3%A1%2C%20Ousia!%20Quero%20agendar%20uma%20Massagem%20Relaxante." target="_blank" rel="noopener">Agendar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="treat reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="8" cy="14" rx="4" ry="3"/><ellipse cx="16" cy="12" rx="3.4" ry="2.6"/><path d="M8 9c0-1 .4-2 .4-2M16 8c0-.8.3-1.6.3-1.6"/></svg></div>
+        <h3>Pedras Quentes</h3>
+        <p>O calor das pedras relaxa a musculatura profundamente e acalma a mente.</p>
+        <a href="https://api.whatsapp.com/send?phone=5535999899632&text=Ol%C3%A1%2C%20Ousia!%20Quero%20agendar%20a%20massagem%20com%20Pedras%20Quentes." target="_blank" rel="noopener">Agendar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="treat reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 10h16M4 14h16M4 18h16"/></svg></div>
+        <h3>Massagem com Pentes &amp; Tecidos</h3>
+        <p>Uma técnica sensorial diferente, que estimula os sentidos e relaxa o corpo.</p>
+        <a href="https://api.whatsapp.com/send?phone=5535999899632&text=Ol%C3%A1%2C%20Ousia!%20Quero%20saber%20mais%20sobre%20a%20Massagem%20com%20Pentes%20e%20Tecidos." target="_blank" rel="noopener">Agendar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="treat reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4-3-7-6-7-10a7 7 0 0 1 7-4 7 7 0 0 1 7 4c0 4-3 7-7 10z"/><path d="M12 8v6"/></svg></div>
+        <h3>Aromaterapia</h3>
+        <p>Óleos essenciais que equilibram as emoções e potencializam o relaxamento.</p>
+        <a href="https://api.whatsapp.com/send?phone=5535999899632&text=Ol%C3%A1%2C%20Ousia!%20Quero%20saber%20mais%20sobre%20a%20Aromaterapia." target="_blank" rel="noopener">Agendar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="treat reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.4"/><path d="M6 21c0-3.3 2.7-6 6-6s6 2.7 6 6"/></svg></div>
+        <h3>Drenagem para Gestantes</h3>
+        <p>Cuidado especial e seguro para aliviar o inchaço e o peso da gestação.</p>
+        <a href="https://api.whatsapp.com/send?phone=5535999899632&text=Ol%C3%A1%2C%20Ousia!%20Quero%20saber%20mais%20sobre%20a%20Drenagem%20para%20Gestantes." target="_blank" rel="noopener">Agendar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="treat reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>Massagem Express (45min)</h3>
+        <p>O cuidado que cabe na sua rotina, para renovar as energias em pouco tempo.</p>
+        <a href="https://api.whatsapp.com/send?phone=5535999899632&text=Ol%C3%A1%2C%20Ousia!%20Quero%20agendar%20a%20Massagem%20Express%20de%2045min." target="_blank" rel="noopener">Agendar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIÊNCIA CTA -->
+<section class="section exp">
+  <div class="wrap">
+    <div class="divider" style="color:var(--gold-soft)">&#10047;</div>
+    <h2 style="margin-top:16px">Reserve um tempo <em>só para você</em></h2>
+    <p>Você merece uma pausa. Agende seu horário na Ousia e viva uma experiência de cuidado do começo ao fim.</p>
+    <a href="https://api.whatsapp.com/send?phone=5535999899632&text=Ol%C3%A1%2C%20Ousia!%20Vim%20pelo%20site%20e%20quero%20agendar%20meu%20hor%C3%A1rio." target="_blank" rel="noopener" class="btn btn-gold">Agendar meu horário</a>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="section" id="depoimentos">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="divider">&#10047;</div>
+      <p class="eyebrow" style="margin-top:14px">Depoimentos</p>
+      <h2>Quem vive, recomenda</h2>
+      <p>5,0 de média em 110 avaliações no Google.</p>
+    </div>
+    <div class="dep-grid">
+      <div class="dep reveal">
+        <div class="stars">★★★★★</div>
+        <p>"O cuidado é incrível, o trabalho é entregue como proposto e o resultado maravilhoso. Super recomendo."</p>
+        <div class="who"><span class="av">A</span><span><b>Alessandra Leslyn</b><small>Avaliação no Google</small></span></div>
+      </div>
+      <div class="dep reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Experiência única, maravilhosa do começo ao fim. Ambiente acolhedor e impecável. Evelyn é um amor, mãos abençoadas."</p>
+        <div class="who"><span class="av">I</span><span><b>Isabela Sousa</b><small>Avaliação no Google</small></span></div>
+      </div>
+      <div class="dep reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Minha experiência na Ousia foi incrível! Cada detalhe do cuidado, feito com carinho e profissionalismo. Um espaço de amor e beleza."</p>
+        <div class="who"><span class="av">M</span><span><b>Marcela Moreira</b><small>Avaliação no Google</small></span></div>
+      </div>
+      <div class="dep reveal">
+        <div class="stars">★★★★★</div>
+        <p>"O serviço é de excelente qualidade e a experiência é completa. Não tem como não se sentir especial nesse lugar."</p>
+        <div class="who"><span class="av">S</span><span><b>Sandra Fernandes Colombo</b><small>Avaliação no Google</small></span></div>
+      </div>
+      <div class="dep reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Evelyn é alguém incrível, tanto como pessoa quanto profissional. Vale cada visita."</p>
+        <div class="who"><span class="av">R</span><span><b>Rubia Souza</b><small>Avaliação no Google</small></span></div>
+      </div>
+      <div class="dep reveal" style="background:linear-gradient(160deg,#fff,var(--cream-2));display:flex;flex-direction:column;justify-content:center;align-items:flex-start">
+        <div class="disp" style="font-size:44px;color:var(--gold-deep);font-weight:600">5,0</div>
+        <div class="stars" style="font-size:18px;margin-top:4px">★★★★★</div>
+        <p style="font-style:normal;color:var(--muted)">Média de 110 avaliações reais de clientes no Google.</p>
+        <a href="https://g.page/r/CRwMXtiFi8w8EBM/review" target="_blank" rel="noopener" class="btn btn-ghost" style="margin-top:14px;padding:10px 18px;font-size:13px">Ver no Google</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="section" id="contato" style="background:var(--cream-2);border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="head reveal" style="text-align:left;margin-left:0">
+      <p class="eyebrow">Contato e localização</p>
+      <h2>Venha viver essa experiência</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="info">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><div class="t">Endereço</div><div class="v">R. Anísio Paiva, 10 - ap 101 · Nova Pouso Alegre<br>Pouso Alegre / MG</div></div>
+        </div>
+        <div class="info">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+          <div><div class="t">WhatsApp</div><div class="v"><a href="https://api.whatsapp.com/send?phone=5535999899632" target="_blank" rel="noopener">(35) 99989-9632</a></div></div>
+        </div>
+        <div class="info">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M8 4v3"/></svg></div>
+          <div><div class="t">Agendamento</div><div class="v">Atendimento com hora marcada, pelo WhatsApp</div></div>
+        </div>
+        <div class="info">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.2c3.2 0 3.6 0 4.85.07M12 8.8a3.2 3.2 0 1 1 0 6.4 3.2 3.2 0 0 1 0-6.4z"/><rect x="3" y="3" width="18" height="18" rx="5"/></svg></div>
+          <div><div class="t">Instagram</div><div class="v"><a href="https://www.instagram.com/ousiaesteticacorporal/" target="_blank" rel="noopener">@ousiaesteticacorporal</a></div></div>
+        </div>
+      </div>
+      <div class="contact-cta reveal">
+        <h3>Agende seu horário</h3>
+        <p>Me chame no WhatsApp, conte o que você precisa e vamos encontrar o melhor cuidado para o seu momento.</p>
+        <a href="https://api.whatsapp.com/send?phone=5535999899632&text=Ol%C3%A1%2C%20Ousia!%20Vim%20pelo%20site%20e%20quero%20agendar%20meu%20hor%C3%A1rio." target="_blank" rel="noopener" class="btn btn-wa btn-block">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 3.5 17.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm4.5 12.4c-.3-.15-1.8-.9-2.08-1-.28-.1-.48-.15-.68.15s-.78 1-.96 1.2c-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.5-.5-.68-.51h-.58c-.2 0-.53.07-.8.38-.28.3-1.05 1.02-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.8-.74 2.05-1.45.25-.7.25-1.31.18-1.44-.07-.13-.27-.2-.57-.35z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+        <div class="socials">
+          <a href="https://www.instagram.com/ousiaesteticacorporal/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s0 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.21 15.58 2.2 15.2 2.2 12s0-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.21 8.8 2.2 12 2.2zm0 3.06A6.74 6.74 0 1 0 12 18.8a6.74 6.74 0 0 0 0-13.48zm0 11.12A4.38 4.38 0 1 1 12 7.6a4.38 4.38 0 0 1 0 8.78zM18.3 5a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0z"/></svg></a>
+          <a href="https://www.facebook.com/ousiaestetica/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a>
+          <a href="https://share.google/4wC0yUOJTXzQlohk1" target="_blank" rel="noopener" aria-label="Google"><svg viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.27-4.74 3.27-8.1z"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84A11 11 0 0 0 12 23z"/><path d="M5.84 14.1a6.6 6.6 0 0 1 0-4.2V7.06H2.18a11 11 0 0 0 0 9.88l3.66-2.84z"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84C6.71 7.31 9.14 5.38 12 5.38z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <span class="wm"><span class="name">Ousia</span><span class="sub">Estética Corporal &amp; Massoterapia</span></span>
+    <p class="made">Com a esteticista Evelyn · Pouso Alegre / MG<br>R. Anísio Paiva, 10 - ap 101 · Nova Pouso Alegre</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://api.whatsapp.com/send?phone=5535999899632&text=Ol%C3%A1%2C%20Ousia!%20Vim%20pelo%20site%20e%20quero%20agendar%20meu%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 3.5 17.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm4.5 12.4c-.3-.15-1.8-.9-2.08-1-.28-.1-.48-.15-.68.15s-.78 1-.96 1.2c-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.5-.5-.68-.51h-.58c-.2 0-.53.07-.8.38-.28.3-1.05 1.02-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.8-.74 2.05-1.45.25-.7.25-1.31.18-1.44-.07-.13-.27-.2-.57-.35z"/></svg>
+</a>
+
+<script>
+const burger=document.getElementById('burger'),mm=document.getElementById('mobileMenu');
+burger.addEventListener('click',()=>mm.classList.toggle('open'));
+mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mm.classList.remove('open')));
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%3)*80+'ms';io.observe(el);});
+</script>
+</body>
+</html>
